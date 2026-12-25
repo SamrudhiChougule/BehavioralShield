@@ -115,7 +115,26 @@ From the processed LANL subset (`200,000` raw authentication events):
 
 ## Dashboard Screenshots
 
-![BehavioralShield Dashboard](docs/screenshots/dash_loaded.png)
+### 1. Security Operations Dashboard
+![BehavioralShield Dashboard](docs/screenshots/dashboard.png)
+
+### 2. Anomaly Trend & Risk Distribution
+![Anomaly Trend and Risk Distribution](docs/screenshots/dashboard_charts.png)
+
+### 3. User Identity & Entity Directory
+![User Directory](docs/screenshots/users.png)
+
+### 4. User Behavioral Profile
+![User Profile Details](docs/screenshots/user_details.png)
+
+### 5. Anomaly Detection & Incident Queue
+![Anomalies Queue](docs/screenshots/anomalies.png)
+
+### 6. Explainable AI — Feature Contribution & Z-Score Breakdown
+![Behavioral Explanation](docs/screenshots/explanations.png)
+
+### 7. Model Governance & Diagnostics
+![Model Diagnostics](docs/screenshots/models.png)
 
 ---
 
