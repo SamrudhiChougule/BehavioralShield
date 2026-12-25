@@ -1,0 +1,8 @@
+time	srcuser	dstuser	src comp	dst comp	type	logon type	authentication orientation	success/failure?
+2026-09-24 09:00:00	U123	U456	WORKSTATION1	SERVER001	Kerberos	Network	Remote	Success
+2026-09-24 09:05:00	U123	U789	WORKSTATION1	DBSERVER01	Kerberos	Network	Remote	Success
+2026-09-24 09:10:00	U456	U123	WORKSTATION2	WORKSTATION1	NTLM	Network	Remote	Failure
+2026-09-24 09:15:00	U789	U123	WORKSTATION3	WORKSTATION1	Kerberos	Network	Remote	Success
+2026-09-24 18:30:00	U999	U000	LAPTOP001	FILESERVER01	Kerberos	RemoteInteractive	Remote	Success
+2026-09-24 18:35:00	U999	U123	LAPTOP001	WORKSTATION1	Kerberos	RemoteInteractive	Remote	Failure
+2026-09-24 22:00:00	U000	U999	WORKSTATION4	LAPTOP001	Kerberos	Network	Remote	Success

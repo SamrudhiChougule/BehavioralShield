@@ -1,0 +1,229 @@
+/* DataTable Component Styles */
+
+.datatable-container {
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.datatable-toolbar {
+  padding: var(--space-md) var(--space-lg);
+  border-bottom: 1px solid var(--border-primary);
+  background: var(--bg-tertiary);
+}
+
+.datatable-search .form-control {
+  background: var(--bg-input);
+  border-color: var(--border-primary);
+  color: var(--text-primary);
+}
+
+.datatable-search .form-control:focus {
+  background: var(--bg-input-focus);
+  border-color: var(--border-focus);
+  box-shadow: 0 0 0 3px var(--accent-blue-muted);
+}
+
+.datatable-search .input-group-text {
+  background: transparent;
+  border-color: var(--border-primary);
+  color: var(--text-secondary);
+}
+
+.datatable-filters-bar {
+  margin: 0 var(--space-lg) var(--space-md);
+  padding: var(--space-sm) var(--space-md);
+}
+
+.datatable-wrapper {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.datatable-table {
+  margin-bottom: 0;
+  color: var(--text-primary);
+}
+
+.datatable-table > :not(caption) > * > * {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--border-primary);
+  vertical-align: middle;
+}
+
+.datatable-head {
+  background: var(--bg-tertiary);
+}
+
+.datatable-head > tr > th {
+  background: var(--bg-tertiary);
+  color: var(--text-secondary);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid var(--border-primary);
+  white-space: nowrap;
+  user-select: none;
+}
+
+.datatable-head > tr > th:hover {
+  background: var(--bg-hover);
+}
+
+.datatable-column-filter {
+  display: flex;
+  gap: 4px;
+}
+
+.datatable-column-filter .form-select,
+.datatable-column-filter .form-control {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+}
+
+.datatable-body > tr {
+  transition: background-color var(--transition-fast);
+}
+
+.datatable-body > tr:hover {
+  background-color: var(--bg-hover) !important;
+}
+
+.datatable-body > tr.selected {
+  background-color: var(--accent-blue-muted) !important;
+}
+
+.datatable-body > tr.striped > td {
+  background-color: var(--bg-tertiary);
+}
+
+.datatable-body > tr > td {
+  border-color: var(--border-primary);
+}
+
+.datatable-expanded-row > td {
+  padding: 0;
+  border-top: 1px solid var(--border-primary);
+  border-bottom: 1px solid var(--border-primary);
+}
+
+.datatable-expanded-content {
+  animation: slideDown 0.2s ease-out;
+}
+
+.datatable-row td:first-child,
+.datatable-head th:first-child {
+  padding-left: 1rem;
+}
+
+.datatable-row td:last-child,
+.datatable-head th:last-child {
+  padding-right: 1rem;
+}
+
+/* Skeleton loader for loading state */
+.skeleton-loader {
+  background: linear-gradient(
+    90deg,
+    var(--bg-tertiary) 25%,
+    var(--bg-hover) 50%,
+    var(--bg-tertiary) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius-md);
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Loading state */
+.datatable-loading {
+  min-height: 300px;
+}
+
+/* Empty state */
+.datatable-empty {
+  min-height: 300px;
+}
+
+.datatable-empty p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+/* Error state */
+.datatable-error {
+  margin: var(--space-lg);
+  border-radius: var(--radius-md);
+}
+
+/* Pagination */
+.datatable-pagination {
+  padding: var(--space-md) var(--space-lg);
+  border-top: 1px solid var(--border-primary);
+  background: var(--bg-tertiary);
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.datatable-page-size .form-select {
+  background: var(--bg-input);
+  border-color: var(--border-primary);
+  color: var(--text-primary);
+  width: auto;
+}
+
+.datatable-page-size .form-select:focus {
+  background: var(--bg-input-focus);
+  border-color: var(--border-focus);
+  box-shadow: 0 0 0 3px var(--accent-blue-muted);
+}
+
+.datatable-info {
+  white-space: nowrap;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .datatable-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .datatable-search {
+    max-width: 100% !important;
+  }
+
+  .datatable-pagination {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .datatable-info {
+    order: -1;
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* Print styles */
+@media print {
+  .datatable-toolbar,
+  .datatable-filters-bar,
+  .datatable-pagination {
+    display: none !important;
+  }
+
+  .datatable-wrapper {
+    overflow: visible !important;
+  }
+
+  .datatable-table {
+    font-size: 0.75rem;
+  }
+}
